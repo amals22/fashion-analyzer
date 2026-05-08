@@ -6,19 +6,7 @@ app = Flask(__name__)
 
 # Sample dataset (you can expand)
 products = [
-    {
-        "id": 1,
-        "name": "Men Casual Shirt",
-        "rating": 4.2,
-        "image": "images/shirt.jpg",
-        "reviews": [
-            "Good quality and comfortable",
-            "Nice fabric but size issue",
-            "Excellent product loved it",
-            "Not worth the price",
-            "Very good and stylish"
-        ]
-    },
+    
     {
         "id": 2,
         "name": "Women Summer Dress",
@@ -109,7 +97,47 @@ products = [
             "Perfect for occasions",
             "Excellent quality"
         ]
-    }
+    },
+    {
+    "id": 8,
+    "name": "Men Printed T-Shirt",
+    "rating": 4.4,
+    "image": "images/tshirt.jpg",
+    "reviews": [
+        "Soft fabric and comfortable",
+        "Perfect fit and stylish design",
+        "Color quality is good",
+        "Worth buying",
+        "Very trendy and lightweight"
+    ]
+},
+    {
+    "id": 9,
+    "name": "Smart Wrist Watch",
+    "rating": 4.5,
+    "image": "images/watch.jpg",
+    "reviews": [
+        "Battery backup is excellent",
+        "Stylish and modern look",
+        "Very useful fitness features",
+        "Display quality is amazing",
+        "Good value for money"
+    ]
+},
+    {
+    "id": 10,
+    "name": "Fashion Bracelet",
+    "rating": 4.1,
+    "image": "images/bracelet.jpg",
+    "reviews": [
+        "Elegant and stylish",
+        "Looks premium",
+        "Comfortable to wear",
+        "Good finishing quality",
+        "Perfect for daily use"
+    ]
+}
+    
 ]
 
 # Sentiment calculation

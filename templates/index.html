@@ -2,24 +2,37 @@
 <html>
 <head>
     <title>Fashion Analyzer</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
 
 <h1>Fashion Products</h1>
 
 <div class="container">
+
     {% for product in products %}
+
     <div class="card">
-        <img src="{{ url_for('static', filename=product.image) }}" alt="product">
+
+        <img src="{{ url_for('static', filename=product.image) }}"
+             alt="product">
 
         <h2>{{ product.name }}</h2>
 
         <p class="rating">⭐ {{ product.rating }}</p>
 
-        <a class="btn" href="/analyze/{{ product.id }}">Analyze</a>
+        <a class="btn"
+           href="/analyze/{{ product.id }}">
+           Analyze
+        </a>
+
     </div>
+
     {% endfor %}
+
 </div>
 
 </body>
